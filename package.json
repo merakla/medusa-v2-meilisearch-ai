@@ -1,0 +1,15 @@
+{
+  "name": "@merakla/medusa-v2-meilisearch-ai",
+  "version": "1.0.0",
+  "description": "Sub-15ms typo-tolerant Meilisearch sync & instant search helper for MedusaJS v2 and Next.js 16.",
+  "license": "MIT",
+  "author": "Merakla Studio <support@merakla.com> (https://merakla.com)",
+  "homepage": "https://merakla.com/products/medusa-v2-meilisearch-ai",
+  "main": "dist/index.js",
+  "types": "dist/index.d.ts",
+  "files": ["dist", "README.md", "AGENT_GUIDE.md"],
+  "scripts": {
+    "build": "tsc -p tsconfig.json",
+    "typecheck": "tsc --noEmit"
+  }
+}
